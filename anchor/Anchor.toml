@@ -6,13 +6,16 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-basic = "JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H"
+commission_transfer = "5yBQdDCbHFX4tDvUvtEihTfrquDkDv37teGcsYAgg8bV"
+
+[programs.devnet]
+commission_transfer = "5yBQdDCbHFX4tDvUvtEihTfrquDkDv37teGcsYAgg8bV"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]

@@ -1,8 +1,8 @@
 // Here we export some useful types and functions for interacting with the Anchor program.
 import { AnchorProvider, Program } from '@coral-xyz/anchor'
 import { Cluster, PublicKey } from '@solana/web3.js'
-import BasicIDL from '../target/idl/basic.json'
-import type { Basic } from '../target/types/basic'
+import BasicIDL from '../target/idl/commission_transfer.json'
+import type { Basic } from '../target/types/commission_transfer'
 
 // Re-export the generated IDL and type
 export { Basic, BasicIDL }

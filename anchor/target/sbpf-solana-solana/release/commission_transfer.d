@@ -1,0 +1,1 @@
+/home/akhil/projects/solana-practice/commission-transfer/anchor/target/sbpf-solana-solana/release/commission_transfer.so: /home/akhil/projects/solana-practice/commission-transfer/anchor/programs/commission_transfer/src/lib.rs
